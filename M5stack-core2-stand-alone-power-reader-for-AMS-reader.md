@@ -12,10 +12,10 @@ Import- and export prices based on Vindstød (Danish) charges.
 ![IMG_0842](https://user-images.githubusercontent.com/113230479/194697393-0e024e24-e7ae-4c61-90d2-625a0adc09f2.jpeg)
 
 ## Instructions
-1. Modify section "config" at the top.
-2. Install vsiual studio code
+1. Modify section "config" at the top of main.py.
+2. Install visual studio code (VSC)
 3. install VSC extension: vscode-m5stack-mpy
-4. Connect by "Add M5Stack in bottom left corner" of VSC
+4. Connect by "Add M5Stack" in bottom left corner of VSC
 5. Upload main.py
 6. Setup m5stack to execute main.py at startup
 7. Done!
