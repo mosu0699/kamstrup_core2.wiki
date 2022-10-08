@@ -1,13 +1,19 @@
 # Stand alone power reader based on M5Stack core2.
 It reads data from the brilliant [AmsToMqttBridge](https://github.com/gskjold/AmsToMqttBridge) bridge made by [gskjold](https://github.com/gskjold).
 
-Displays effective delta power price (kr/h), power import (W), current import- and export price, daily usage (kr) and hourly usage (kr), from data read from AMS reader ams2mqtt2 in Kamstrup power reader.
+Displays:
+1. Effective power price (kr/h) (+/-). The color is red when importing and green when exporting. This is the price for the next used kWh.
+2. Power import (W) (+/-). The color is red when importing and green when exporting.
+3. Current import price this hour.
+4. Current export price this hour.
+5. Daily usage (kr).
+6. Hourly usage (kr).
 
-Time is read from dk.pool.ntp.org.
+The time is read from dk.pool.ntp.org.
 
-Power Prices read from energidataservice.dk.
+The power prices read from energidataservice.dk.
 
-Import- and export prices based on Vindstød (Danish) charges.
+The import- and export prices are based on Vindstød (Danish) charges.
 
 ![IMG_0842](https://user-images.githubusercontent.com/113230479/194697393-0e024e24-e7ae-4c61-90d2-625a0adc09f2.jpeg)
 
